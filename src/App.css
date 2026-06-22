@@ -178,3 +178,31 @@
     border-right-color: var(--border);
   }
 }
+
+/* Traditional layout replacing Tailwind utilities */
+.app-outer {
+  min-height: 100vh;
+  padding: 2.5rem 0;
+  background: var(--bg);
+}
+
+.app-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: grid;
+  gap: 1.5rem;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+@media (min-width: 640px) {
+  .app-inner {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-inner {
+    padding: 0 2rem;
+  }
+}

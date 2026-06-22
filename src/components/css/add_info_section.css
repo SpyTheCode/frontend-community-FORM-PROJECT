@@ -1,0 +1,13 @@
+.add-info-section {
+    padding: 20px;
+    background: #eef6ff;
+    border-radius: 12px;
+}
+
+.add-info-section h2 {
+    margin-bottom: 8px;
+}
+
+.add-info-section p {
+    color: #555;
+}

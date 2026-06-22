@@ -1,0 +1,13 @@
+.signup-section {
+    padding: 20px;
+    background: #eef7ff;
+    border-radius: 12px;
+}
+
+.signup-section h2 {
+    margin-bottom: 8px;
+}
+
+.signup-section p {
+    color: #555;
+}

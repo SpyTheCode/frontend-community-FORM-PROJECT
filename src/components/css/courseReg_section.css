@@ -1,0 +1,13 @@
+.course-reg-section {
+    padding: 20px;
+    background: #f0f7ff;
+    border-radius: 12px;
+}
+
+.course-reg-section h2 {
+    margin-bottom: 8px;
+}
+
+.course-reg-section p {
+    color: #555;
+}

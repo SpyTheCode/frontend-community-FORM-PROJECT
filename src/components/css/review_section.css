@@ -1,0 +1,13 @@
+.review-section {
+    padding: 20px;
+    background: #f4f4f9;
+    border-radius: 12px;
+}
+
+.review-section h2 {
+    margin-bottom: 8px;
+}
+
+.review-section p {
+    color: #555;
+}

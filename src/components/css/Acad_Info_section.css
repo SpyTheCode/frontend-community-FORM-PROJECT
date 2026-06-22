@@ -1,0 +1,13 @@
+.acad-info-section {
+    padding: 20px;
+    background: #e9f7ef;
+    border-radius: 12px;
+}
+
+.acad-info-section h2 {
+    margin-bottom: 8px;
+}
+
+.acad-info-section p {
+    color: #555;
+}
