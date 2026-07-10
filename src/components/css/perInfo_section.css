@@ -1,4 +1,4 @@
-.personal-info-section {
+/* .personal-info-section {
     padding: 20px;
     background: #fff7e8;
     border-radius: 12px;
@@ -10,4 +10,332 @@
 
 .personal-info-section p {
     color: #555;
+} */
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 100vw;
+    height: auto;
+    background-color: #F0F4FF;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.par h1 {
+    font-weight: 700;
+    margin: 0;
+    color: #1E40AF;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+img {
+    width: 40px;
+    height: 40px;
+    background-color: blue;
+    padding: 5px;
+    border-radius: 30%;
+    color: #F0F4FF;
+}
+
+.pngProfile {
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+}
+
+.par {
+    margin-left: 20px;
+    display: flex;
+    text-align: left;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.par p {
+
+    margin: 4px 0 0 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.secID {
+    display: grid;
+    min-width: 100px;
+    height: 1.8em;
+    font-size: 12px;
+    font-weight: 700;
+    justify-content: center;
+    align-items: center;
+    background-color: #DBEAFE;
+    color: #1E40AF;
+    border-radius: 30px;
+    margin-right: 60px
+}
+
+.Nationality {
+    margin-bottom: 20px;
+}
+
+.nation {
+    margin-bottom: 10px;
+}
+
+.displayGrid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.genderMarital {
+    display: flex;
+    gap: 10%;
+    padding-bottom: 50px;
+}
+
+.section3 {
+    display: flex;
+    padding-bottom: 30px;
+    margin-top: 20px;
+    justify-content: space-between;
+}
+
+.wrapWhite {
+    background-color: white;
+    border-radius: 30px;
+    padding: 40px;
+    height: auto;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.important {
+    color: red;
+    padding-left: 0.3rem;
+}
+
+.selectNational {
+    color: #1E40AF;
+    font: inherit;
+}
+
+.Nationality,
+.divState {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+.select {
+    /* width: 500px;
+    height: 40px;
+    border-radius: 15px; */
+    background-color: #F8FAFF;
+    border-color: #1E40AF;
+    /* padding-left: 10px; */
+}
+
+.select,
+.stateOfOrigin {
+    width: 100%;
+    /* Changed from 500px to fill the parent container */
+    height: 40px;
+    border-radius: 15px;
+    padding-left: 10px;
+}
+
+select {
+    width: 100%;
+    height: 40px;
+    border-radius: 15px;
+    padding-left: 10px;
+}
+
+@media screen and (width < 670px) {
+    select {
+        width: 200px;
+    }
+
+    .webAddress {
+        width: 150px;
+    }
+}
+
+.labelGender,
+.labelMaritalStatus {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+
+}
+
+
+.continent {
+    font-weight: 700;
+    padding-right: 20px;
+}
+
+.stateType {
+    color: #1E40AF;
+    font: inherit;
+}
+
+.state {
+    border-color: #1E40AF;
+    color: white;
+    height: 40px;
+    border-radius: 15px;
+    border-color: #1E40AF;
+    padding-left: 10px;
+}
+
+
+
+.gender {
+    color: #1E40AF;
+    font: inherit;
+}
+
+.divGender,
+.maritalStatus {
+    display: flex;
+    gap: 25px;
+    align-items: start;
+    flex-wrap: wrap;
+}
+
+/* .divGender label {
+    padding-right: 10px;
+    padding-right: 5px;
+} */
+
+.marital {
+    color: #1E40AF;
+    font: inherit;
+}
+
+.address {
+    color: #1E40AF;
+    font: inherit;
+}
+
+.inputAddress {
+    border-radius: 10px;
+    background-color: #F8FAFF;
+    border: 1px solid rgb(201, 239, 240);
+}
+
+.rAddress {
+
+    padding-bottom: 20px;
+}
+
+.rAddress input[type="text"] {
+    width: 90%;
+    height: 20vh;
+    padding-top: 5px;
+    padding-bottom: 80px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.gSpace {
+    display: grid;
+    row-gap: 5px;
+    padding-top: 10px;
+}
+
+.FC {
+    color: #1E40AF;
+    font: inherit;
+}
+
+.color {
+    width: 40px;
+    height: 40px;
+    border-radius: 20%;
+}
+
+.space {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    column-gap: 10px;
+}
+
+.pick {
+    font-size: 15px;
+    color: #5685c6;
+
+}
+
+.fColor {
+    padding-bottom: 30px;
+}
+
+.website {
+    color: #1E40AF;
+    font: inherit;
+}
+
+.webAddress {
+    width: 300px;
+    height: 40px;
+    border: 1px solid rgb(201, 239, 240);
+    border-radius: 10px;
+    padding-left: 10px;
+    /* border-style: solid; */
+}
+
+.wAddress {
+    margin-bottom: 30px;
+}
+
+.save {
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 30px;
+    background-color: #1E40AF;
+    color: white;
+    font-weight: 600;
+}
+
+.reset {
+    padding: 12px 30px;
+    border-radius: 10px;
+    margin-top: 30px;
+    background-color: #F8FAFF;
+    color: #aac2e1;
+    border: 1.5px solid rgb(201, 239, 240);
+    border-color: #DBEAFE;
+    font-weight: 600;
+}
+
+.save:hover {
+    background-color: #6c82cd;
+}
+
+.reset:hover {
+    background-color: rgb(231, 158, 158);
+    color: white;
+}
+
+.saveReset {
+    display: flex;
+    gap: 10px;
+    align-items: center;
 }
